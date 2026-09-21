@@ -58,16 +58,19 @@ export const HOTSPOTS: Hotspot[] = [
 
 export interface Recipe {
   slug: string;
+  /** "\n" marks the source's <br>; rendered uppercase. */
   title: string;
 }
 
 export const RECIPES: Recipe[] = [
-  { slug: "jack-honey-ginger", title: "Jack Honey & Ginger" },
-  { slug: "tennessee-honey-lemonade", title: "Tennessee Honey & Lemonade" },
-  { slug: "tennessee-honey-ginger-beer", title: "Tennessee Honey & Ginger Beer" },
-  { slug: "jack-and-coke", title: "Jack & Coke" },
-  { slug: "jack-honey-smash", title: "Jack Honey Smash" },
+  { slug: "jack-honey-ginger", title: "Jack Honey\n& Ginger" },
+  { slug: "tennessee-honey-lemonade", title: "Tennessee Honey\n& Lemonade" },
+  { slug: "tennessee-honey-ginger-beer", title: "Tennessee Honey\n& Ginger Beer" },
+  { slug: "jack-and-coke", title: "Jack\n& Coke" },
+  { slug: "jack-honey-smash", title: "Jack Honey\nSmash" },
 ];
+
+export const RECIPES_INITIAL_INDEX = 2;
 
 export const recipeImage = (slug: string) => asset(`asset/recipe/${slug}/preview-card.webp`);
 

@@ -1,0 +1,12 @@
+/* app.css */
+.label-xl.smallcaps{font-family:Motlow,Akzidenz Grotesk,arial,sans-serif;letter-spacing:.04em}
+.label-l.smallcaps{font-family:Motlow,Akzidenz Grotesk,arial,sans-serif;letter-spacing:.04em}
+.label-m.smallcaps{font-family:Motlow,Akzidenz Grotesk,arial,sans-serif;letter-spacing:.04em}
+.label-s{font-family:Knockout,Akzidenz Grotesk,arial,sans-serif;text-transform:uppercase;letter-spacing:-.01em;line-height:1.1538461538em;font-size:13px}
+@media screen and (min-width:480px) { .label-s{font-size:calc(13px + 5*(100vw - 480px)/1440)} }
+@media screen and (min-width:1920px) { .label-s{font-size:18px} }
+.label-s.smallcaps{font-family:Motlow,Akzidenz Grotesk,arial,sans-serif;letter-spacing:.04em}
+.body-m.smallcaps{font-family:Motlow,Akzidenz Grotesk,arial,sans-serif;text-transform:uppercase;letter-spacing:.04em;line-height:1.15625em;font-size:17px}
+@media screen and (min-width:480px) { .body-m.smallcaps{font-size:calc(17px + 15*(100vw - 480px)/1440)} }
+@media screen and (min-width:1920px) { .body-m.smallcaps{font-size:32px} }
+.label-2cezeca{margin-top:1.2em;width:6em;text-align:center}
