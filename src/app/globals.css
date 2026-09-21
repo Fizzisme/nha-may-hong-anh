@@ -7,9 +7,18 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: "Geist", "Geist Fallback", ui-sans-serif, system-ui, sans-serif;
-  --font-mono: "Geist Mono", "Geist Mono Fallback", ui-monospace, monospace;
-  --font-heading: var(--font-sans);
+  --font-sans: var(--font-fc-akzidenz), arial, sans-serif;
+  --font-mono: ui-monospace, monospace;
+  --font-heading: var(--font-fc-jasper), var(--font-fc-akzidenz), arial, sans-serif;
+  --font-akzidenz: var(--font-fc-akzidenz), arial, sans-serif;
+  --font-jasper: var(--font-fc-jasper), var(--font-fc-akzidenz), arial, sans-serif;
+  --font-knockout: var(--font-fc-knockout), var(--font-fc-akzidenz), arial, sans-serif;
+  --font-motlow: var(--font-fc-motlow), var(--font-fc-akzidenz), arial, sans-serif;
+  --color-fc-ink: #000104;
+  --color-fc-cream: #eae8db;
+  --color-fc-card: #e5e3d3;
+  --color-fc-stone: #cccab8;
+  --color-fc-honey: #ffcb05;
   --color-sidebar-ring: var(--sidebar-ring);
   --color-sidebar-border: var(--sidebar-border);
   --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
@@ -49,8 +58,8 @@
 }
 
 :root {
-  --background: oklch(1 0 0);
-  --foreground: oklch(0.145 0 0);
+  --background: #000104;
+  --foreground: #eae8db;
   --card: oklch(1 0 0);
   --card-foreground: oklch(0.145 0 0);
   --popover: oklch(1 0 0);
@@ -115,6 +124,18 @@
   --sidebar-accent-foreground: oklch(0.985 0 0);
   --sidebar-border: oklch(1 0 0 / 10%);
   --sidebar-ring: oklch(0.556 0 0);
+}
+
+/*
+ * Source site's fluid type: min at 480px, +delta px spread over 1440px, capped at 1920px.
+ * Usage: `fc-fluid [--fs-min:17px] [--fs-delta:7]`; override range with [--fs-from:800px] [--fs-span:1120].
+ */
+@utility fc-fluid {
+  font-size: clamp(
+    var(--fs-min),
+    calc(var(--fs-min) + var(--fs-delta) * (100vw - var(--fs-from, 480px)) / var(--fs-span, 1440)),
+    calc(var(--fs-min) + var(--fs-delta) * 1px)
+  );
 }
 
 @layer base {

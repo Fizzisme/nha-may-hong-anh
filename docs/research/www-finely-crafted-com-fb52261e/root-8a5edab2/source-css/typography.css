@@ -1,0 +1,23 @@
+/* app.css */
+.abs-fill{top:0;right:0;bottom:0;left:0;position:absolute}
+.heading-xl{font-family:Jasper Standard,Akzidenz Grotesk,arial,sans-serif;text-transform:uppercase;letter-spacing:-.02em;line-height:1em;font-size:80px}
+@media screen and (min-width:480px) { .heading-xl{font-size:calc(80px + 300*(100vw - 480px)/1440)} }
+@media screen and (min-width:1920px) { .heading-xl{font-size:380px} }
+.label-xl{font-family:Knockout,Akzidenz Grotesk,arial,sans-serif;text-transform:uppercase;letter-spacing:-.01em;line-height:.9375em;font-size:21px}
+@media screen and (min-width:480px) { .label-xl{font-size:calc(21px + 11*(100vw - 480px)/1440)} }
+@media screen and (min-width:1920px) { .label-xl{font-size:32px} }
+.label-xl.smallcaps{font-family:Motlow,Akzidenz Grotesk,arial,sans-serif;letter-spacing:.04em}
+.label-l{font-family:Knockout,Akzidenz Grotesk,arial,sans-serif;text-transform:uppercase;letter-spacing:-.01em;font-size:18px}
+@media screen and (min-width:480px) { .label-l{font-size:calc(18px + 6*(100vw - 480px)/1440)} }
+@media screen and (min-width:1920px) { .label-l{font-size:24px} }
+.label-l.smallcaps{font-family:Motlow,Akzidenz Grotesk,arial,sans-serif;letter-spacing:.04em}
+.label-m{font-family:Knockout,Akzidenz Grotesk,arial,sans-serif;text-transform:uppercase;letter-spacing:-.01em;font-size:13px}
+@media screen and (min-width:480px) { .label-m{font-size:calc(13px + 7*(100vw - 480px)/1440)} }
+@media screen and (min-width:1920px) { .label-m{font-size:20px} }
+.label-m.smallcaps{font-family:Motlow,Akzidenz Grotesk,arial,sans-serif;letter-spacing:.04em}
+.label-s.smallcaps{font-family:Motlow,Akzidenz Grotesk,arial,sans-serif;letter-spacing:.04em}
+.body-m.smallcaps{font-family:Motlow,Akzidenz Grotesk,arial,sans-serif;text-transform:uppercase;letter-spacing:.04em;line-height:1.15625em;font-size:17px}
+@media screen and (min-width:480px) { .body-m.smallcaps{font-size:calc(17px + 15*(100vw - 480px)/1440)} }
+@media screen and (min-width:1920px) { .body-m.smallcaps{font-size:32px} }
+.icon-1RPHevu{display:inline-block;vertical-align:middle}
+.icon-1RPHevu svg{display:block}
